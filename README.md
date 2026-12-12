@@ -1,5 +1,7 @@
 # NetworkingAsyncAwaitPackage
 
+*Support du cursus « Concepteur Développeur d'Applications, spécialité iOS ». Code écrit par moi.*
+
 Package Swift léger pour les appels HTTP. Il remplace le code réseau répétitif par deux appels génériques en `async/await`.
 
 ## Fonctionnalités
